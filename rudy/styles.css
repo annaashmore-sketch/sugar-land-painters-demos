@@ -835,11 +835,33 @@ dialog.est-dialog::backdrop { background: rgba(12,15,20,0.68); backdrop-filter: 
   .footer-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 680px) {
-  .header-inner { gap: 8px; min-height: 64px; }
-  .brand-logo { height: 42px; max-width: 230px; }
+  .header-inner {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 0;
+    padding: 14px 0 12px;
+  }
+  .brand-link {
+    justify-content: center;
+    width: 100%;
+  }
+  .brand-logo {
+    height: auto;
+    width: min(88vw, 320px);
+    max-width: 92%;
+    max-height: 52px;
+  }
   .brand-sub { display: none; }
-  .phone-link { font-size: 0.84rem; }
-  .btn-estimate { padding: 9px 12px; font-size: 0.82rem; }
+  .header-cta {
+    width: 100%;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .phone-link { font-size: 0.92rem; }
+  .btn-estimate { padding: 10px 15px; font-size: 0.86rem; }
   .grid-2, .grid-3, .grid-4, .footer-grid { grid-template-columns: 1fr; }
   .swatch-grid-6 { grid-template-columns: repeat(3, 1fr); }
   .swatch-grid-5 { grid-template-columns: repeat(5, 1fr); }
